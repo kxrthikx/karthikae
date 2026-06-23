@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fav Lines🫴</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #00c6ff, #4e98fa, #ff4b2b);
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .content {
+    max-width: 700px;
+  }
+
+  h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.6);
+  }
+
+  p.song {
+    font-size: 18px;
+    color: #ffe600;
+    font-weight: bold;
+    line-height: 2;
+  }
+
+  p.text {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 20px;
+  }
+
+  .heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s infinite linear;
+    opacity: 0.8;
+  }
+
+  @keyframes float {
+    0% {
+      transform: translateY(100vh) scale(0.5);
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-10vh) scale(1.2);
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="content">
+
+  <!-- MAIN TITLE TOP -->
+  <h1> Fav Lines🫴</h1>
+
+  <p class="song">
+            பேரழகின் மேலே ஒரு துரும்பும் தொடாது... 🌸<br>
+    பிஞ்சு முகம் ஒரு நொடியும் வாடக் கூடாது 🥺❤️<br>
+            உன்னை பார்த்திருப்பேன் விழிகள் மூடாது...👀💫<br>
+    உன்னை தாண்டி எதுவும் தெரியக்கூடாது!<br><br>
+            தாரமே தாரமே வா...🫴 வாழ்வின் வாசமே வாசமே நீ தானே!💕<br>
+    தாரமே தாரமே வா... எந்தன் சுவாசமே சுவாசமே நீ உயிரே வா! 😍💏
+  </p>
+
+  <p class="text">
+    Love is pure energy 💖  
+    It fills heart with happiness 🌿  
+    True bond never fades ✨  
+  </p>
+
+</div>
+
+<!-- Floating hearts -->
+<span class="heart" style="left:10%;">🤍</span>
+<span class="heart" style="left:10%;">💚</span>
+<span class="heart" style="left:25%; animation-delay:1s;">🤍</span>
+<span class="heart" style="left:45%; animation-delay:2s;">💞</span>
+<span class="heart" style="left:70%; animation-delay:3s;">🫶</span>
+<span class="heart" style="left:85%; animation-delay:4s;">😍</span>
+
+</body>
+</html>

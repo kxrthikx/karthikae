@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Girl</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#ff0080,#7928ca,#00c6ff,#ff4d6d);
+    background-size:400% 400%;
+    animation:gradientBG 10s ease infinite;
+    position:relative;
+    text-align:center;
+}
+
+/* Animated Background */
+
+@keyframes gradientBG{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* Floating Bubbles */
+
+.bubble{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,0.15);
+    animation:float 8s infinite linear;
+}
+
+.b1{
+    width:120px;
+    height:120px;
+    top:10%;
+    left:8%;
+}
+
+.b2{
+    width:180px;
+    height:180px;
+    bottom:10%;
+    right:8%;
+    animation-duration:10s;
+}
+
+.b3{
+    width:80px;
+    height:80px;
+    bottom:25%;
+    left:20%;
+    animation-duration:6s;
+}
+
+.b4{
+    width:60px;
+    height:60px;
+    top:18%;
+    right:22%;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-30px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Heading */
+
+h1{
+    font-size:55px;
+    font-weight:700;
+    color:white;
+    letter-spacing:3px;
+    text-shadow:0 0 20px rgba(255,255,255,0.9);
+    animation:glow 2s infinite alternate;
+}
+
+/* Glow Animation */
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 35px #ffd6ff;
+    }
+}
+
+/* Poem */
+
+.poem{
+    margin-top:30px;
+    font-size:22px;
+    line-height:2;
+    color:white;
+    animation:fadeText 2s ease;
+}
+
+@keyframes fadeText{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heart Animation */
+
+.heart{
+    margin-top:30px;
+    font-size:60px;
+    animation:heartBeat 1s infinite;
+}
+
+@keyframes heartBeat{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.4);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:450px){
+
+    h1{
+        font-size:40px;
+    }
+
+    .poem{
+        font-size:18px;
+        padding:0 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Bubbles -->
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+<div class="bubble b4"></div>
+
+<!-- Content -->
+
+<div>
+
+    <h1>Smart Girl ✨</h1>
+
+    <div class="poem">
+
+        💫 கனவுகளை நனவாக்கும் துணிவு நீ... <br><br>
+
+        🌸 சிரிப்பில் உலகை கவரும் அழகு நீ... <br><br>
+
+        👑 அறிவிலும் அன்பிலும் ராணி நீ... <br><br>
+
+        💖 உன் தன்னம்பிக்கை தான் உன் சக்தி...
+
+    </div>
+
+    <div class="heart">💜</div>
+
+</div>
+
+</body>
+</html>

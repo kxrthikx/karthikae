@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<title>love</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+/* Animated gradient background */
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(-45deg, #ff6a88, #ffcc70, #6a85b6, #b8c6db);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Dark glass overlay */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.35);
+}
+
+/* Floating light circles effect */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  animation: floatUp 8s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+/* Center text */
+.content {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass text box */
+.box {
+  color: white;
+  font-size: 24px;
+  text-align: center;
+  padding: 20px 30px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+  animation: glow 2.5s ease-in-out infinite alternate;
+}
+
+/* glow effect */
+@keyframes glow {
+  0% { box-shadow: 0 0 20px rgba(255,255,255,0.2); }
+  100% { box-shadow: 0 0 45px rgba(255,255,255,0.6); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<!-- floating circles -->
+<div class="circle" style="left:10%; width:20px; height:20px; animation-duration:6s;"></div>
+<div class="circle" style="left:30%; width:15px; height:15px; animation-duration:8s;"></div>
+<div class="circle" style="left:60%; width:25px; height:25px; animation-duration:7s;"></div>
+<div class="circle" style="left:80%; width:18px; height:18px; animation-duration:9s;"></div>
+
+<div class="content">
+  <div class="box">
+       💝அம்மாவின் அன்பும் அப்பாவின் பாதுகாப்பும்...
+      என் உலகத்தை அழகாக்கும் இரு சிறகுகள்💞🪽
+                அவர்களின் தியாகம் தான்
+              என் எதிர்காலத்தின் வெளிச்சம்🌟
+  </div>
+</div>
+
+</body>
+</html>

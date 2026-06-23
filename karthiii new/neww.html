@@ -1,0 +1,133 @@
+<!-- song.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Favourite Song</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#a18cd1,#89f7fe);
+      background-size:400% 400%;
+      animation:gradient 10s ease infinite;
+    }
+
+    @keyframes gradient{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    .song-card{
+      width:420px;
+      padding:40px;
+      border-radius:30px;
+      background:rgba(255,255,255,0.15);
+      backdrop-filter:blur(12px);
+      box-shadow:0 10px 40px rgba(0,0,0,0.2);
+      text-align:center;
+      animation:zoomIn 1.5s ease;
+    }
+
+    @keyframes zoomIn{
+      from{
+        transform:scale(0.5);
+        opacity:0;
+      }
+      to{
+        transform:scale(1);
+        opacity:1;
+      }
+    }
+
+    h1{
+      color:white;
+      font-size:38px;
+      margin-bottom:25px;
+      text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .lyrics p{
+      color:white;
+      font-size:22px;
+      margin:15px 0;
+      opacity:0;
+      animation:fadeText 1s forwards;
+    }
+
+    .lyrics p:nth-child(1){
+      animation-delay:1s;
+    }
+
+    .lyrics p:nth-child(2){
+      animation-delay:2s;
+    }
+
+    .lyrics p:nth-child(3){
+      animation-delay:3s;
+    }
+
+    .lyrics p:nth-child(4){
+      animation-delay:4s;
+    }
+
+    @keyframes fadeText{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .music{
+      font-size:50px;
+      animation:musicBeat 1s infinite;
+      margin-bottom:20px;
+    }
+
+    @keyframes musicBeat{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.2);}
+      100%{transform:scale(1);}
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="song-card">
+
+    <div class="music">🎧</div>
+
+    <h1>💖 Fav Song</h1>
+
+    <div class="lyrics">
+      <p>🎶 Nee Kavithaigala...</p>
+      <p>✨ Kanavugal pola vandhaye...</p>
+      <p>💜 En nenjil forever nee...</p>
+      <p>🌸 My favourite melody...</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
